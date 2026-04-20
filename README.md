@@ -12,14 +12,27 @@ Một trợ lý trí tuệ nhân tạo chuyên sâu về Business Intelligence (
 
 ## 🏗️ Kiến trúc Hệ thống (Tech Stack)
 
-Dự án được thiết kế theo mô hình Monorepo với sự phân tách rõ ràng giữa Frontend và Backend:
+**🧠 AI & Logic Engine:**
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![Llama 3 (Groq)](https://img.shields.io/badge/Llama_3_(Groq)-000000?style=flat-square&logo=meta&logoColor=white)
 
-* **Core AI Engine:** LangChain, LangGraph (Multi-Agent Workflow)
-* **LLM Provider:** Groq API (Llama 3)
-* **Vector Database & Embeddings:** ChromaDB, HuggingFace (`all-MiniLM-L6-v2` chạy local)
-* **Backend:** FastAPI, Python, Uvicorn
-* **Frontend:** Next.js (App Router), React, Tailwind CSS, Axios
+**⚙️ Hệ sinh thái Backend & Vector:**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat-square&logo=fastapi&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B6B?style=flat-square&logo=databricks&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
 
+**🎨 Giao diện Frontend:**
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
+
+---
+*Dự án được thiết kế theo mô hình Monorepo với sự phân tách rõ ràng:*
+* **Core AI Engine:** Xử lý luồng Multi-Agent Workflow, kiểm duyệt dữ liệu và tự động sửa lỗi truy vấn.
+* **Vector Memory:** Sử dụng mô hình `all-MiniLM-L6-v2` chạy local để nhúng (embed) các định luật sinh ra từ SQL vào không gian Vector.
+* **API Gateway:** FastAPI chịu trách nhiệm giao tiếp giữa Frontend và bộ não LLM thông qua chuẩn RESTful.
 ## 🚀 Hướng dẫn Cài đặt & Khởi chạy
 
 ### 1. Yêu cầu hệ thống
