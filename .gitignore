@@ -1,0 +1,30 @@
+# ==== BẢO MẬT API KEY (TỐI QUAN TRỌNG) ====
+backend/.env
+.env
+
+# ==== PYTHON & BACKEND ====
+backend/__pycache__/
+backend/venv/
+backend/.venv/
+
+# ==== CHROMA VECTOR DATABASE ====
+# Không đẩy cục DB nặng hàng trăm MB lên mạng, AI sẽ tự học lại
+backend/knowledge_base/vector_db/
+
+# ==== FRONTEND (NEXT.JS) ====
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+.DS_Store
+
+# ==== DỮ LIỆU DATA (KHÔNG ĐẨY LÊN GIT) ====
+data/
+*.csv
+
+# ==== THƯ MỤC TẠM CỦA AI ====
+backend/knowledge_base/memory/
+backend/knowledge_base/.obsidian/
+
+# ==== DOCKER DATABASE VOLUMES ====
+docker/postgres_data/
+docker/pgdata/
